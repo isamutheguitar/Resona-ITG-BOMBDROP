@@ -1,0 +1,11 @@
+{
+  "name": "ITG-BombDrop",
+  "id": "org.itg.bombdrop-box",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "Dedicated Box App for ITG-BombDrop (org.itg.bombdrop-dsp): 8-step polyphonic WSOLA Drop (-1..-7, OCT) + -24st virtual-pedal Dive Bomb (max -36st) with 5 TOE/HEEL presets, MOMENT/TOGGLE switch modes, 12-segment vertical dive meter, and 0-latency pure bypass.",
+  "kind": "app",
+  "sources": [
+    "src/app.cpp"
+  ]
+}

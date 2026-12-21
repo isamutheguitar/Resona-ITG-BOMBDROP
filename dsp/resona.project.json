@@ -1,0 +1,13 @@
+{
+  "name": "ITG BOMBDROP DSP",
+  "id": "org.itg.bombdrop-dsp",
+  "version": "0.1.0",
+  "api": 1,
+  "description": "48kHz polyphonic WSOLA Drop + -24st Dive Bomb DSP engine (max -36st at OCT) with zero-latency background-warmed pure bypass and PSRAM history buffer.",
+  "sources": [
+    "src/BombDropDsp.cpp",
+    "src/dsp.cpp",
+    "src/ui.cpp",
+    "src/main.cpp"
+  ]
+}
